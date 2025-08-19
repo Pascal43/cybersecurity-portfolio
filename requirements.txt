@@ -1,0 +1,74 @@
+# Core Security Libraries
+cryptography==41.0.7
+pycryptodome==3.19.0
+hashlib-compat==1.0.0
+
+# Network Security
+scapy==2.5.0
+python-nmap==0.7.1
+paramiko==3.4.0
+netaddr==0.8.0
+
+# Web Security
+requests==2.31.0
+beautifulsoup4==4.12.2
+selenium==4.15.2
+lxml==4.9.3
+
+# Web Framework
+flask==3.0.0
+flask-cors==4.0.0
+flask-sqlalchemy==3.1.1
+flask-login==0.6.3
+
+# Database
+sqlalchemy==2.0.23
+pymongo==4.6.0
+redis==5.0.1
+
+# Data Processing
+pandas==2.1.4
+numpy==1.25.2
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Machine Learning for Security
+scikit-learn==1.3.2
+tensorflow==2.15.0
+torch==2.1.1
+
+# Threat Intelligence
+virustotal-api==1.1.11
+abuseipdb==0.0.3
+shodan==1.30.1
+
+# Logging and Monitoring
+loguru==0.7.2
+prometheus-client==0.19.0
+
+# Testing and Development
+pytest==7.4.3
+pytest-cov==4.1.0
+black==23.11.0
+flake8==6.1.0
+
+# Utilities
+python-dotenv==1.0.0
+click==8.1.7
+rich==13.7.0
+tqdm==4.66.1
+colorama==0.4.6
+
+# API and JSON
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+
+# File Processing
+python-magic==0.4.27
+pefile==2023.2.7
+yara-python==4.3.1
+
+# System and OS
+psutil==5.9.6
+pywin32==306; sys_platform == "win32"
